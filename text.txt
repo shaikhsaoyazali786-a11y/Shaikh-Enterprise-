@@ -1,0 +1,138 @@
+&lt;!DOCTYPE html&gt;
+&lt;html lang="bn"&gt;
+&lt;head&gt;
+  &lt;meta charset="UTF-8" /&gt;
+  &lt;meta name="viewport" content="width=device-width, initial-scale=1.0" /&gt;
+  &lt;title&gt;শেখ এন্টারপ্রাইজ — অ্যালুমিনিয়াম, পিভিসি ও স্টিল ফ্যাব্রিকেশন&lt;/title&gt;
+  &lt;style&gt;
+    :root {
+      --primary: #0f172a;
+      --accent: #0284c7;
+      --light: #f8fafc;
+      --text: #1e293b;
+      --muted: #64748b;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+    body { background: var(--light); color: var(--text); line-height: 1.6; }
+    header { background: var(--primary); color: #fff; padding: 1rem 5%; display: flex; justify-content: space-between; align-items: center; position: sticky; top: 0; z-index: 100; }
+    header h1 { font-size: 1.5rem; letter-spacing: 0.5px; }
+    nav a { color: #e2e8f0; text-decoration: none; margin-left: 1.5rem; font-size: 0.95rem; }
+    nav a:hover { color: #38bdf8; }
+    .hero { background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 100%); color: #fff; text-align: center; padding: 5rem 1.5rem; }
+    .hero h2 { font-size: 2.4rem; margin-bottom: 1rem; }
+    .hero p { font-size: 1.15rem; max-width: 650px; margin: 0 auto 2rem; color: #cbd5e1; }
+    .btn { display: inline-block; background: var(--accent); color: #fff; padding: 0.85rem 1.8rem; border-radius: 6px; text-decoration: none; font-weight: 600; transition: background 0.2s; }
+    .btn:hover { background: #0369a1; }
+    section { padding: 4rem 5%; max-width: 1100px; margin: 0 auto; }
+    .section-title { text-align: center; font-size: 1.9rem; margin-bottom: 0.5rem; color: var(--primary); }
+    .section-sub { text-align: center; color: var(--muted); margin-bottom: 2.5rem; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1.5rem; }
+    .card { background: #fff; border-radius: 10px; padding: 1.8rem; box-shadow: 0 4px 12px rgba(0,0,0,0.06); border-top: 4px solid var(--accent); }
+    .card h3 { font-size: 1.25rem; margin-bottom: 0.7rem; color: var(--primary); }
+    .card p { color: var(--muted); font-size: 0.95rem; }
+    .features { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1.2rem; text-align: center; }
+    .feature-box { background: #fff; padding: 1.5rem; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.04); }
+    .contact-box { background: #fff; padding: 2.5rem; border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.06); max-width: 600px; margin: 0 auto; }
+    .form-group { margin-bottom: 1.2rem; }
+    label { display: block; margin-bottom: 0.4rem; font-weight: 600; font-size: 0.9rem; }
+    input, select, textarea { width: 100%; padding: 0.75rem; border: 1px solid #cbd5e1; border-radius: 6px; font-size: 1rem; }
+    button { width: 100%; background: var(--primary); color: #fff; border: none; padding: 0.9rem; font-size: 1rem; font-weight: 600; border-radius: 6px; cursor: pointer; }
+    button:hover { background: #1e293b; }
+    footer { background: var(--primary); color: #94a3b8; text-align: center; padding: 1.5rem; margin-top: 3rem; font-size: 0.9rem; }
+  &lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;header&gt;
+    &lt;h1&gt;শেখ এন্টারপ্রাইজ&lt;/h1&gt;
+    &lt;nav&gt;
+      &lt;a href="#services"&gt;পণ্য ও সেবা&lt;/a&gt;
+      &lt;a href="#why-us"&gt;কেন আমরাই সেরা&lt;/a&gt;
+      &lt;a href="#contact"&gt;যোগাযোগ&lt;/a&gt;
+    &lt;/nav&gt;
+  &lt;/header&gt;
+
+  &lt;div class="hero"&gt;
+    &lt;h2&gt;আধুনিক ইন্টেরিয়র ও ফ্যাব্রিকেশন সমাধান&lt;/h2&gt;
+    &lt;p&gt;শেখ এন্টারপ্রাইজ-এ পাচ্ছেন টেকসই ও মানসম্মত অ্যালুমিনিয়ামের কাজ, পিভিসি দরজা, বাথরুমের ফলস সিলিং এবং সিঁড়ির স্টিলের রেলিং—সুলভ মূল্যে ও নিখুঁত ফিটিংসহ।&lt;/p&gt;
+    &lt;a href="#contact" class="btn"&gt;বিনামূল্যে কোটেশন নিন&lt;/a&gt;
+  &lt;/div&gt;
+
+  &lt;section id="services"&gt;
+    &lt;h2 class="section-title"&gt;আমাদের পণ্য ও সেবাসমূহ&lt;/h2&gt;
+    &lt;p class="section-sub"&gt;আপনার বাড়ি, অফিস ও দোকানের জন্য আধুনিক ডিজাইনের নির্ভরযোগ্য সমাধান&lt;/p&gt;
+    &lt;div class="grid"&gt;
+      &lt;div class="card"&gt;
+        &lt;h3&gt;অ্যালুমিনিয়ামের কাজ&lt;/h3&gt;
+        &lt;p&gt;স্লাইডিং জানালা, পার্টিশন, অ্যালুমিনিয়াম দরজা এবং কাস্টম ফ্রেম—মজবুত ও দীর্ঘস্থায়ী ফিনিশিং।&lt;/p&gt;
+      &lt;/div&gt;
+      &lt;div class="card"&gt;
+        &lt;h3&gt;পিভিসি দরজা&lt;/h3&gt;
+        &lt;p&gt;বাথরুম ও ঘরের জন্য ওয়াটারপ্রুফ, মরিচারোধী এবং আকর্ষণীয় ডিজাইনের মজবুত পিভিসি দরজা।&lt;/p&gt;
+      &lt;/div&gt;
+      &lt;div class="card"&gt;
+        &lt;h3&gt;বাথরুমের ফলস সিলিং&lt;/h3&gt;
+        &lt;p&gt;আধুনিক পিভিসি ও ডেকোরেটিভ ফলস সিলিং, যা বাথরুমকে করে আরও পরিচ্ছন্ন ও দৃষ্টিনন্দন।&lt;/p&gt;
+      &lt;/div&gt;
+      &lt;div class="card"&gt;
+        &lt;h3&gt;সিঁড়ির স্টিলের রেলিং&lt;/h3&gt;
+        &lt;p&gt;স্টেইনলেস স্টিলের (SS) মজবুত ও চকচকে সিঁড়ির রেলিং এবং ব্যালকনি গ্রিল ইনস্টলেশন।&lt;/p&gt;
+      &lt;/div&gt;
+    &lt;/div&gt;
+  &lt;/section&gt;
+
+  &lt;section id="why-us"&gt;
+    &lt;h2 class="section-title"&gt;কেন শেখ এন্টারপ্রাইজ বেছে নেবেন?&lt;/h2&gt;
+    &lt;p class="section-sub"&gt;গুণগত মান ও গ্রাহক সন্তুষ্টিই আমাদের প্রধান লক্ষ্য&lt;/p&gt;
+    &lt;div class="features"&gt;
+      &lt;div class="feature-box"&gt;
+        &lt;h4&gt;উন্নত মানের উপকরণ&lt;/h4&gt;
+        &lt;p&gt;দীর্ঘস্থায়ী ও টেকসই অ্যালুমিনিয়াম, পিভিসি ও স্টিল ব্যবহার।&lt;/p&gt;
+      &lt;/div&gt;
+      &lt;div class="feature-box"&gt;
+        &lt;h4&gt;দক্ষ কারিগর&lt;/h4&gt;
+        &lt;p&gt;অভিজ্ঞ মিস্ত্রি দ্বারা নিখুঁত মাপজোখ ও ফিটিং।&lt;/p&gt;
+      &lt;/div&gt;
+      &lt;div class="feature-box"&gt;
+        &lt;h4&gt;সাশ্রয়ী মূল্য&lt;/h4&gt;
+        &lt;p&gt;বাজারের সেরা দামে স্বচ্ছ হিসাব ও সময়মতো ডেলিভারি।&lt;/p&gt;
+      &lt;/div&gt;
+    &lt;/div&gt;
+  &lt;/section&gt;
+
+  &lt;section id="contact"&gt;
+    &lt;h2 class="section-title"&gt;অর্ডার বা তথ্যের জন্য যোগাযোগ করুন&lt;/h2&gt;
+    &lt;p class="section-sub"&gt;আপনার প্রয়োজন জানান, আমরা দ্রুত যোগাযোগ করব&lt;/p&gt;
+    &lt;div class="contact-box"&gt;
+      &lt;form onsubmit="event.preventDefault(); alert('ধন্যবাদ! শেখ এন্টারপ্রাইজ আপনার বার্তা পেয়েছে। শীঘ্রই যোগাযোগ করা হবে।');"&gt;
+        &lt;div class="form-group"&gt;
+          &lt;label&gt;আপনার নাম&lt;/label&gt;
+          &lt;input type="text" placeholder="আপনার নাম লিখুন" required /&gt;
+        &lt;/div&gt;
+        &lt;div class="form-group"&gt;
+          &lt;label&gt;মোবাইল নম্বর&lt;/label&gt;
+          &lt;input type="tel" placeholder="আপনার ফোন নম্বর লিখুন" required /&gt;
+        &lt;/div&gt;
+        &lt;div class="form-group"&gt;
+          &lt;label&gt;কাজের ধরন নির্বাচন করুন&lt;/label&gt;
+          &lt;select&gt;
+            &lt;option&gt;অ্যালুমিনিয়ামের কাজ&lt;/option&gt;
+            &lt;option&gt;পিভিসি দরজা&lt;/option&gt;
+            &lt;option&gt;বাথরুমের ফলস সিলিং&lt;/option&gt;
+            &lt;option&gt;সিঁড়ির স্টিলের রেলিং&lt;/option&gt;
+            &lt;option&gt;অন্যান্য কাজ&lt;/option&gt;
+          &lt;/select&gt;
+        &lt;/div&gt;
+        &lt;div class="form-group"&gt;
+          &lt;label&gt;বিস্তারিত বিবরণ / ঠিকানা&lt;/label&gt;
+          &lt;textarea rows="3" placeholder="কাজের মাপ বা আপনার ঠিকানা লিখুন"&gt;&lt;/textarea&gt;
+        &lt;/div&gt;
+        &lt;button type="submit"&gt;বার্তা পাঠান&lt;/button&gt;
+      &lt;/form&gt;
+    &lt;/div&gt;
+  &lt;/section&gt;
+
+  &lt;footer&gt;
+    &lt;p&gt;© ২০২৬ শেখ এন্টারপ্রাইজ — সর্বস্বত্ব সংরক্ষিত।&lt;/p&gt;
+  &lt;/footer&gt;
+&lt;/body&gt;
+&lt;/html&gt;
